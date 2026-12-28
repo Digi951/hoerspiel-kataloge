@@ -1,8 +1,8 @@
 {
   "collectionName": "Die drei ???",
   "version": 6,
-  "lastUpdated": "2026-11-26",
-  "entryCount": 259,
+  "lastUpdated": "2026-12-21",
+  "entryCount": 260,
   "entries": [
     {
       "number": 1,
@@ -2174,10 +2174,19 @@
       "number": 242,
       "title": "und das weiße Auge",
       "releaseYear": 2026,
+      "appleMusicURL": "https://music.apple.com/de/album/6823539999",
+      "spotifyURL": "https://open.spotify.com/intl-de/album/7u4lpU0sH9vcpd9c3OAk2R",
+      "deezerURL": "https://www.deezer.com/album/1123100022",
+      "audibleURL": "https://www.audible.de/pd/B0HNKNRKZZ"
+    },
+    {
+      "number": 243,
+      "title": "Fußball-Skandal",
+      "releaseYear": 2027,
       "appleMusicURL": "",
       "spotifyURL": "",
       "deezerURL": "",
-      "audibleURL": ""
+      "audibleURL": "https://www.audible.de/pd/B0HW2Q7CZ8"
     },
     {
       "kind": "special",

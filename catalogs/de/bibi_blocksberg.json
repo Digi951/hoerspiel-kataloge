@@ -1,8 +1,8 @@
 {
   "collectionName": "Bibi Blocksberg",
   "version": 4,
-  "lastUpdated": "2026-11-26",
-  "entryCount": 172,
+  "lastUpdated": "2026-12-21",
+  "entryCount": 173,
   "entries": [
     {
       "number": 1,
@@ -1501,6 +1501,15 @@
       "spotifyURL": "",
       "deezerURL": "https://www.deezer.com/album/1135043961",
       "audibleURL": ""
+    },
+    {
+      "number": 169,
+      "title": "rettet den Feenbusch",
+      "releaseYear": 2027,
+      "appleMusicURL": "",
+      "spotifyURL": "",
+      "deezerURL": "",
+      "audibleURL": "https://www.audible.de/pd/B0HW4C2ZMD"
     },
     {
       "kind": "special",

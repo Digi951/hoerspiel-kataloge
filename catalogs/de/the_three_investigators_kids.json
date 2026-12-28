@@ -1,8 +1,8 @@
 {
   "collectionName": "Die drei ??? Kids",
   "version": 2,
-  "lastUpdated": "2026-11-26",
-  "entryCount": 105,
+  "lastUpdated": "2026-12-21",
+  "entryCount": 107,
   "entries": [
     {
       "number": 1,
@@ -942,6 +942,15 @@
       "audibleURL": "https://www.audible.de/pd/B0HHJQXFJP"
     },
     {
+      "number": 105,
+      "title": "Fiese Fälscherbande",
+      "releaseYear": 2027,
+      "appleMusicURL": "",
+      "spotifyURL": "",
+      "deezerURL": "",
+      "audibleURL": "https://www.audible.de/pd/B0HW8QHXNV"
+    },
+    {
       "kind": "special",
       "slug": "24-tage-voller-spannung-adventskalender-2026",
       "title": "24 Tage voller Spannung! (Adventskalender)",
@@ -952,6 +961,17 @@
       "appleMusicURL": "https://music.apple.com/de/album/6820989125",
       "deezerURL": "https://www.deezer.com/album/1117772032",
       "audibleURL": "https://www.audible.de/pd/B0HMS1NJYJ"
+    },
+    {
+      "kind": "special",
+      "slug": "drachen-alarm-mini-fall-2026",
+      "title": "Drachen-Alarm (Mini-Fall)",
+      "releaseYear": 2026,
+      "number": 2,
+      "spotifyURL": "https://open.spotify.com/intl-de/album/3GYnZV9GIKYjmpqLOLFn6l",
+      "appleMusicURL": "https://music.apple.com/de/album/6833858893",
+      "deezerURL": "https://www.deezer.com/album/1144973961",
+      "audibleURL": "https://www.audible.de/pd/B0HRZC1X1N"
     }
   ]
 }
